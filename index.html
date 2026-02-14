@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seven Days, One Sky</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+    <div id="start-overlay">
+        <h1>Seven Days, One Sky</h1>
+        <p style="color: #ccc; margin-bottom: 20px;">Turn up the volume</p>
+        <button id="start-btn">Tap to Begin</button>
+    </div>
+
+    <div id="custom-cursor">❤️</div>
+
+    <canvas id="global-canvas"></canvas>
+
+    <div id="nav-controls">
+        <button class="nav-btn" onclick="prevSlide()">▲</button>
+        <button class="nav-btn" onclick="nextSlide()">▼</button>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="background.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="main-container">
+        
+        <section id="scene-opening">
+            <h1 class="anim-fade-in">Some stories don’t start loudly...</h1>
+            <p class="anim-fade-in" style="animation-delay: 2s;">they start magically.</p>
+        </section>
+
+        <section id="scene-balloons">
+            <div id="balloon-layer"></div>
+            <h2>Love is in the air</h2>
+            <p>Pop the balloons, or let them fly.</p>
+        </section>
+
+        <section id="scene-fireworks">
+            <div id="magic-text-container">
+                <h1 id="happy-val-text">Happy   Valentine's   Day  My  Wife 💞💝</h1>
+            </div>
+            <h2>You light up my world...</h2>
+            <button id="firework-btn">Make Magic Happen</button>
+        </section>
+
+        <section id="scene-letter">
+            <div id="letter-content" class="anim-flicker">
+                <span id="typewriter-text"></span><span class="cursor">|</span>
+                <div id="hidden-line" class="hidden-line"></div>
+            </div>
+        </section>
+
+        <section id="scene-collage">
+            <h2>Our Golden Moments</h2>
+            <div class="gallery-grid" id="gallery-grid"></div>
+        </section>
+
+        <section id="scene-gravity">
+            <h2>Everything finds its way back to you.</h2>
+        </section>
+
+        <section id="scene-climax">
+            <h1 id="climax-text">This wasn’t just a normal week.. but a magical one <br> OUR FIRST VALENTINE'S WEEK TOGETHER</h1>
+        </section>
+
+        <section id="scene-timeline">
+            <h2>Love didn't fit into one day.</h2>
+            <p>So I gave it seven.</p>
+            <div class="timeline-container" id="timeline-container"></div>
+            <button id="replay-btn" onclick="replaySite()">↺ Replay Story</button>
+            <p style="margin-top: 30px; font-size: 0.9rem;">Whenever you're ready... I'll be right here.</p>
+        </section>
+
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
